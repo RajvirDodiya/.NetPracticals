@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="py-5">
+    <div class="p-5 mb-4 bg-white rounded-3 shadow-sm border">
+        <div class="container-fluid py-2">
+            <span class="badge bg-primary mb-2">B.Tech CE · Semester 5 · .NET Technologies (01CE1523)</span>
+            <h1 class="display-5 fw-bold text-dark">Student Course Registration System</h1>
+            <p class="col-md-9 fs-5 text-muted">
+                An ASP.NET Core MVC application developed as part of the Self-Learning Activity. This application demonstrates the MVC architecture, Razor Views, Tag Helpers, model binding, and data validation using Data Annotations.
+            </p>
+            <div class="d-flex gap-3 mt-4">
+                <a asp-controller="Student" asp-action="Create" class="btn btn-primary btn-lg px-4 shadow-sm">
+                    📝 Register New Student
+                </a>
+                <a asp-controller="Student" asp-action="Index" class="btn btn-outline-secondary btn-lg px-4 shadow-sm">
+                    👥 View Registered Students
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mt-2">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Model & Data Annotations</h5>
+                    <p class="card-text text-muted">
+                        Implements the <code>Student</code> model with strong validation annotations including <code>[Required]</code>, <code>[StringLength]</code>, <code>[EmailAddress]</code>, and <code>[Range]</code>.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="card-title text-success">Controller & Routing</h5>
+                    <p class="card-text text-muted">
+                        <code>StudentController</code> handles HTTP GET and POST requests, validates <code>ModelState.IsValid</code>, saves data in an in-memory collection, and controls view flow.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="card-title text-info">Razor Views & Tag Helpers</h5>
+                    <p class="card-text text-muted">
+                        Views built using Razor syntax (<code>@@model</code>, <code>@@foreach</code>) and Tag Helpers (<code>asp-action</code>, <code>asp-for</code>, <code>asp-validation-for</code>) for seamless form handling.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
