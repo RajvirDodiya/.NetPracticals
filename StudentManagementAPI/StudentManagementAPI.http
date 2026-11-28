@@ -1,0 +1,36 @@
+@StudentManagementAPI_HostAddress = https://localhost:7081
+
+### GET all students
+GET {{StudentManagementAPI_HostAddress}}/api/students
+Accept: application/json
+
+### GET student by Id
+GET {{StudentManagementAPI_HostAddress}}/api/students/1
+Accept: application/json
+
+### POST create new student
+POST {{StudentManagementAPI_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "name": "Riya Patel",
+  "email": "riya@example.com",
+  "course": "B.Tech CE"
+}
+
+### PUT update existing student
+PUT {{StudentManagementAPI_HostAddress}}/api/students/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Aarav Shah",
+  "email": "aarav.shah@example.com",
+  "course": "B.Tech IT"
+}
+
+### DELETE student by Id
+DELETE {{StudentManagementAPI_HostAddress}}/api/students/2
+
+### GET health check middleware endpoint
+GET {{StudentManagementAPI_HostAddress}}/health
